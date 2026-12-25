@@ -1,0 +1,164 @@
+[
+  {
+    "id": "fc-c1-01",
+    "category": "Từ vựng C1",
+    "partHint": "Part 5",
+    "front": "contingent on / upon",
+    "back": "phụ thuộc vào điều kiện gì (= dependent on / subject to)",
+    "example": "Final disbursement of the grant is contingent on receipt of an audited report.",
+    "trapNote": "Nhớ giới từ: contingent ON, commensurate WITH, conducive TO, pertinent TO."
+  },
+  {
+    "id": "fc-c1-02",
+    "category": "Từ vựng C1",
+    "partHint": "Part 5–7",
+    "front": "supersede",
+    "back": "thay thế, làm hết hiệu lực của phiên bản cũ",
+    "example": "The updated compliance manual will immediately supersede all previous editions.",
+    "trapNote": "Hay bẫy với surpass (vượt trội về con số), suspend (tạm đình chỉ), sustain (duy trì)."
+  },
+  {
+    "id": "fc-c1-03",
+    "category": "Từ vựng C1",
+    "partHint": "Part 5",
+    "front": "notwithstanding (+ N)",
+    "back": "bất chấp, mặc dù (= despite / in spite of)",
+    "example": "Notwithstanding the persistent delays, we fulfilled 98% of corporate orders.",
+    "trapNote": "Là GIỚI TỪ đi với cụm danh từ; dễ bị nhầm với Whereas / Inasmuch as / Provided that (+ mệnh đề)."
+  },
+  {
+    "id": "fc-c1-04",
+    "category": "Từ vựng C1",
+    "partHint": "Part 5",
+    "front": "commensurate with",
+    "back": "tương xứng với (thường đi với salary / experience)",
+    "example": "Compensation will be commensurate with the candidate's industry experience.",
+    "trapNote": "Đi kèm giới từ WITH, không đi với ON hoặc TO."
+  },
+  {
+    "id": "fc-c1-05",
+    "category": "Từ vựng C1",
+    "partHint": "Part 5",
+    "front": "stipulate (that + S + V nguyên thể)",
+    "back": "quy định rõ trong hợp đồng / chính sách",
+    "example": "Company policy stipulates that any claim exceeding $500 be approved directly.",
+    "trapNote": "Kích hoạt thức giả định (subjunctive): luôn dùng BE/V-inf chứ không chia is/approves."
+  },
+  {
+    "id": "fc-c1-06",
+    "category": "Từ vựng C1",
+    "partHint": "Part 5–7",
+    "front": "disbursement",
+    "back": "sự giải ngân, chi trả (từ quỹ / ngân sách)",
+    "example": "Final disbursement of the research grant occurs before June 30.",
+    "trapNote": "Hay xuất hiện cùng grant, funds, stipend, reimbursement."
+  },
+  {
+    "id": "fc-c1-07",
+    "category": "Từ vựng C1",
+    "partHint": "Part 5–7",
+    "front": "preclude",
+    "back": "ngăn cản, khiến điều gì không thể xảy ra (= prevent)",
+    "example": "Severe weather conditions precluded any outdoor inspection this morning.",
+    "trapNote": "Khác nghĩa với include (bao gồm) hay conclude (kết luận)."
+  },
+  {
+    "id": "fc-c1-08",
+    "category": "Từ vựng C1",
+    "partHint": "Part 5–7",
+    "front": "unprecedented",
+    "back": "chưa từng có tiền lệ, cao/nhiều kỷ lục",
+    "example": "The firm experienced unprecedented demand for its cold-chain sensors.",
+    "trapNote": "Cấu trúc quen thuộc: unprecedented growth / demand / level of support."
+  },
+  {
+    "id": "fc-c1-09",
+    "category": "Từ vựng C1",
+    "partHint": "Part 3–4",
+    "front": "accredited",
+    "back": "được công nhận chính thức, được cấp thẻ/chứng nhận",
+    "example": "Front rows are reserved exclusively for accredited journalists.",
+    "trapNote": "Trong đáp án thường paraphrase thành approved / certified / licensed."
+  },
+  {
+    "id": "fc-pp-01",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 3–4",
+    "front": "ahead of schedule",
+    "back": "↔ early delivery / earlier than planned",
+    "example": "Accepting the shipment three days ahead of schedule → taking an early delivery.",
+    "trapNote": "Cặp paraphrase xuất hiện cực kỳ thường xuyên ở Part 3, 4 và Part 7."
+  },
+  {
+    "id": "fc-pp-02",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 2–4",
+    "front": "sign off on (something)",
+    "back": "↔ authorize / give final approval / approve",
+    "example": "Ms. Takahashi still hasn't signed off on the Q3 projections.",
+    "trapNote": "Trong Part 2, câu trả lời kiểu 'X hasn't signed off yet' là trả lời gián tiếp cho câu hỏi When."
+  },
+  {
+    "id": "fc-pp-03",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 3–4",
+    "front": "push the deadline back",
+    "back": "↔ postpone / delay / defer / move back",
+    "example": "We've already pushed the deadline back twice → further delays are undesirable.",
+    "trapNote": "Đừng nhầm push back (hoãn lại) với push forward / pull forward (đẩy sớm lên)."
+  },
+  {
+    "id": "fc-pp-04",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 3",
+    "front": "our storage bay is already overflowing",
+    "back": "↔ currently lacks space / has no room left",
+    "example": "Câu hỏi hàm ý: người nói phản đối nhận hàng sớm vì kho hết chỗ.",
+    "trapNote": "Cảnh giác bẫy nghĩa đen 'nước tràn' (a water pipe has leaked)."
+  },
+  {
+    "id": "fc-pp-05",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 7",
+    "front": "carry over (into next month)",
+    "back": "↔ roll over (rules / unused credits)",
+    "example": "Will unused May hours carry over into June? ↔ verify rollover rules.",
+    "trapNote": "Gặp rất nhiều ở email hỏi chính sách gia hạn, số ngày nghỉ phép hoặc hạn mức phòng họp."
+  },
+  {
+    "id": "fc-pp-06",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 3–4",
+    "front": "external catering surcharge",
+    "back": "↔ outside food fee",
+    "example": "Requires sign-off if a space triggers an external catering surcharge.",
+    "trapNote": "Toàn bộ cụm 3 từ đều được đổi đồng nghĩa: external→outside, catering→food, surcharge→fee."
+  },
+  {
+    "id": "fc-pp-07",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 3",
+    "front": "vacate an area / Section C is vacated",
+    "back": "↔ empty a designated space / clear out",
+    "example": "If Section C isn't vacated in time ↔ verifying a space will be emptied on time.",
+    "trapNote": "Vacate = rời đi/để trống mặt bằng, không chỉ dùng cho việc nghỉ việc."
+  },
+  {
+    "id": "fc-pp-08",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 4",
+    "front": "look over the attached thermal log",
+    "back": "↔ review temperature test data that was sent",
+    "example": "Voicemail QA: Could you look over the attached thermal log before 3 p.m.?",
+    "trapNote": "Chú ý gốc nhiệt học: thermal ↔ temperature; look over ↔ review."
+  },
+  {
+    "id": "fc-pp-09",
+    "category": "Cặp Paraphrase",
+    "partHint": "Part 7",
+    "front": "bring your own adapter as a backup",
+    "back": "↔ carry a spare cable converter",
+    "example": "Triple Passage AV notice: adapter ↔ cable converter; backup ↔ spare.",
+    "trapNote": "Trong Part 7 câu hỏi 'advised to bring', hầu như không bao giờ lặp lại nguyên văn từ gốc."
+  }
+]

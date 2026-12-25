@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-white text-duo-ink dark:bg-duo-bg dark:text-duo-snow transition-colors duration-200;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  /* ===== Duolingo-style Design System ===== */
+
+  /* Flat card: rounded, 2px border */
+  .duo-card {
+    @apply rounded-2xl border-2 border-duo-light-border bg-white dark:border-duo-border dark:bg-duo-card;
+  }
+
+  /* 3D selectable tile: 2px border + 4px bottom border, presses down on click */
+  .duo-tile {
+    @apply rounded-2xl border-2 border-b-4 border-duo-light-border bg-white transition-all duration-100
+      hover:bg-duo-light-hover active:translate-y-1 active:border-b-0
+      dark:border-duo-border dark:bg-duo-card dark:hover:bg-duo-card-hover;
+  }
+
+  /* 3D button base */
+  .btn-3d {
+    @apply inline-flex select-none items-center justify-center gap-2 rounded-2xl border-2 border-b-4 px-5 py-3
+      text-sm font-extrabold uppercase tracking-wider transition-all duration-100
+      hover:brightness-110 active:translate-y-1 active:border-b-0
+      disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  .btn-green {
+    @apply border-duo-green border-b-duo-green-dark bg-duo-green text-white;
+  }
+  .btn-blue {
+    @apply border-duo-blue border-b-duo-blue-dark bg-duo-blue text-white;
+  }
+  .btn-purple {
+    @apply border-duo-purple border-b-duo-purple-dark bg-duo-purple text-white;
+  }
+  .btn-orange {
+    @apply border-duo-orange border-b-duo-orange-dark bg-duo-orange text-white;
+  }
+  .btn-red {
+    @apply border-duo-red border-b-duo-red-dark bg-duo-red text-white;
+  }
+  .btn-ghost {
+    @apply border-duo-light-border bg-white text-duo-blue hover:bg-duo-light-hover hover:brightness-100
+      dark:border-duo-border dark:bg-transparent dark:text-duo-blue dark:hover:bg-duo-card;
+  }
+
+  /* Colored icon block with 3D bottom edge */
+  .icon-block {
+    @apply flex shrink-0 items-center justify-center rounded-2xl border-b-4 text-white;
+  }
+
+  /* Pill progress bar (thick, with glossy highlight) */
+  .pill-track {
+    @apply relative h-5 w-full overflow-hidden rounded-full bg-duo-light-border dark:bg-duo-border;
+  }
+  .pill-fill {
+    @apply relative h-full rounded-full transition-all duration-500;
+  }
+  .pill-shine {
+    @apply absolute left-2 right-2 top-[3px] h-[5px] rounded-full bg-white/35;
+  }
+
+  /* Muted helper text */
+  .text-muted {
+    @apply text-duo-ink-muted dark:text-duo-snow-muted;
+  }
+
+  .duo-input {
+    @apply w-full rounded-xl border-2 border-duo-light-border bg-duo-light-hover px-3 py-2.5 font-bold text-duo-ink
+      focus:border-duo-blue focus:outline-none
+      dark:border-duo-border dark:bg-duo-bg dark:text-duo-snow;
+  }
+
+  /* 3D Flashcard Flip */
+  .flip-perspective {
+    perspective: 1100px;
+  }
+  .flip-card-inner {
+    position: relative;
+    width: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .flip-card-flipped {
+    transform: rotateY(180deg);
+  }
+  .flip-face {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .flip-face-back {
+    transform: rotateY(180deg);
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e5e5e5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d0d0d0;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #37464f;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4b5c66;
+}
